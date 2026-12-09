@@ -94,14 +94,16 @@ if __name__ == "__main__":
         raise SystemExit(1)
 
     if result_correct is not True:
-        print(f"FAIL — verify_password(correct_password, hash) returned {result_correct!r}; expected True.")
+        print(f"FAIL — verify_password(correct_password, hash) "
+              f"returned {result_correct!r}; expected True.")
         raise SystemExit(1)
 
     print("  verify_password(correct_password, hash) → True  ✓")
 
     result_wrong = verify_password(wrong_password, h)
     if result_wrong is not False:
-        print(f"FAIL — verify_password(wrong_password, hash) returned {result_wrong!r}; expected False.")
+        print(f"FAIL — verify_password(wrong_password, hash) "
+              f"returned {result_wrong!r}; expected False.")
         raise SystemExit(1)
 
     print("  verify_password(wrong_password,  hash) → False ✓")
